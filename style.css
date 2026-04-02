@@ -3,38 +3,37 @@ body {
   margin: 0;
   padding: 0;
 
-  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
-  url("img/fundo.png");
-  
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  background-attachment: fixed;
-}
-
-html, body {
-  height: 100%;
-  background-color: transparent !important;
-}
-
-.container {
-  background: transparent !important;
+  background: linear-gradient(135deg,#2b2b2b,#1a1a1a);
+  min-height: 100vh;
 }
 
 section.container {
-  background: rgba(255, 255, 255, 0.9);
+  background: rgba(255, 255, 255, 0.95);
   border-radius: 15px;
-  padding: 20px;
+  padding: 25px;
 }
+
+/* TITULO */
 
 .titulo {
   color: #dc3545;
   font-weight: bold;
 }
 
-.descricao {
-  font-size: 18px;
+/* CARD INGREDIENTES */
+
+.ingredientes-card{
+  margin-top:15px;
+  border:none;
+  border-radius:10px;
 }
+
+.ingredientes-card .card-title{
+  font-weight:bold;
+  color:#dc3545;
+}
+
+/* LISTA */
 
 .ingredientes {
   list-style: none;
@@ -46,63 +45,109 @@ section.container {
   margin-bottom: 5px;
 }
 
-.preco {
-  background: #dc3545;
-  color: white;
-  display: inline-block;
-  padding: 10px 20px;
-  border-radius: 10px;
-  margin-top: 10px;
+.pagamento{
+  margin-top:10px;
+  display:flex;
+  justify-content:center;
+  gap:15px;
+  font-size:15px;
+  color:#555;
 }
 
-.pagamento {
-  margin-top: 10px;
-  font-size: 16px;
+.pag-item{
+  display:flex;
+  align-items:center;
+  gap:5px;
 }
 
-.btn-custom {
-  margin-top: 15px;
-  background: linear-gradient(45deg, #28a745, #34d058);
-  color: white;
-  padding: 12px 25px;
-  border-radius: 30px;
-  border: none;
-  font-weight: bold;
-  transition: 0.3s;
+.badge-pagamento{
+  display:inline-block;
+  background:#f1f1f1;
+  padding:6px 12px;
+  border-radius:20px;
+  font-size:14px;
+  margin-right:6px;
+  margin-top:4px;
 }
 
-.btn-custom:hover {
-  transform: scale(1.1);
+.preco{
+  background:#dc3545;
+  color:white;
+  font-size:24px;
+  font-weight:bold;
+  padding:14px 25px;
+  border-radius:12px;
+  display:block;
+  text-align:center;
+  margin-top:15px;
+
+  box-shadow:0 6px 15px rgba(0,0,0,0.25);
+  transition:0.3s;
 }
+
+.linha-divisoria{
+  margin:25px 2;
+  opacity:0.2;
+}
+
+/* efeito ao passar o dedo ou mouse */
+
+.preco:hover{
+  transform:scale(1.05);
+  box-shadow:0 10px 25px rgba(0,0,0,0.35);
+}
+
+/* IMAGEM */
 
 .lanche-img {
   max-height: 300px;
   object-fit: cover;
-  filter: brightness(0.9) saturate(1.2);
+  filter: brightness(0.95) saturate(1.1);
+  border-radius: 12px;
 }
 
-footer {
-  margin-top: 50px;
-  padding: 20px;
-  background-color: #212529;
-  color: white;
-  text-align: center;
+.logo-navbar{
+  width:40px;
+  height:40px;
+  object-fit:cover;
+  border-radius:50%;
 }
 
-.chamada {
-    font-weight: bold;
-    font-size: 20px;
-    color: #28a745;
+.categoria{
+  color:#999;
+  font-size:14px;
+  margin-bottom:5px;
 }
 
-/* RESPONSIVO (CELULAR) */
+.lanche-img{
+  transition:0.4s;
+}
+
+.lanche-img:hover{
+  transform:scale(1.05);
+}
+
+/* CHAMADA */
+
+.chamada{
+  font-weight:600;
+  font-size:18px;
+  color:#444;
+  margin-top:10px;
+}
+
+/* RESPONSIVO */
+
 @media (max-width: 768px) {
+
   .titulo {
     font-size: 24px;
     text-align: center;
   }
 
-  .descricao, .ingredientes, .pagamento {
+  .descricao,
+  .ingredientes,
+  .pagamento {
     text-align: center;
   }
 
@@ -111,7 +156,4 @@ footer {
     text-align: center;
   }
 
-  .btn-custom {
-    width: 100%;
-  }
 }

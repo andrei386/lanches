@@ -15,15 +15,14 @@
 
 <nav class="navbar navbar-dark bg-dark">
   <div class="container">
-    <a class="navbar-brand" href="#">Kefufa Dogão</a>
+
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="img/logo.png" class="logo-navbar">
+      <span class="ms-2">Kefufa Dogão</span>
+    </a>
+
   </div>
 </nav>
-
-<div class="container mt-3">
-  <div class="alert alert-success text-center">
-    🎉 Lançamento!
-  </div>
-</div>
 
 <!-- LANCHE -->
 <section class="container mt-5">
@@ -36,34 +35,45 @@
 
     <!-- INFORMAÇÕES -->
     <div class="col-md-6 mt-4 mt-md-0">
-      <h2 class="titulo">🔥 X-Calabresa Especial</h2>
+      <h2 class="titulo"> X-Calabresa Especial</h2>
       
-      <p class="descricao">Pão macio, calabresa suculenta, queijo derretido e aquele sabor irresistível 😋</p>
+      <p class="descricao">
+        Pão macio, calabresa suculenta, queijo derretido e aquele sabor irresistível!!
+      </p>
 
-      <ul class="ingredientes">
-        <li>🥓 Calabresa</li>
-        <li>🧀 Queijo</li>
-        <li>🥬 Alface</li>
-        <li>🧅 Cebola</li>
-        <li>🌭 Molhos especiais</li>
-      </ul>
+      <!-- CARD INGREDIENTES -->
+      <div class="card ingredientes-card">
+        <div class="card-body">
 
-      <h3 class="preço">R$ 22,00</h3>
+          <h5 class="card-title">Ingredientes</h5>
 
-      <p class="pagamento">💳 Pix | Cartão | Dinheiro</p>
+          <ul class="ingredientes">
+            <li>🥓 Calabresa</li>
+            <li>🧀 Queijo</li>
+            <li>🥬 Alface</li>
+            <li>🧅 Cebola</li>
+            <li>🌭 Molhos especiais</li>
+          </ul>
 
-      <h5 class="chamada">🔥 Peça logo o seu!</h5>
+        </div>
+      </div>
+      <hr class="linha-divisória">
+      <h3 class="preco">R$ 22,00</h3>
+
+      <div class="pagamento">
+
+        <span class="badge-pagamento">💳 Cartão</span>
+        <span class="badge-pagamento">⚡ Pix</span>
+        <span class="badge-pagamento">💵 Dinheiro</span>
+
+</div>
+
+      <h5 class="chamada"> Peça o seu agora!</h5>
+
     </div>
 
   </div>
 </section>
-
-
-<script>
-function comprar() {
-  alert("Pedido enviado 😄");
-}
-</script>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
