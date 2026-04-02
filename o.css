@@ -1,0 +1,92 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.titulo {
+  color: #dc3545;
+  font-weight: bold;
+}
+
+.descricao {
+  font-size: 18px;
+}
+
+.ingredientes {
+  list-style: none;
+  padding: 0;
+}
+
+.ingredientes li {
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.preco {
+  background: #dc3545;
+  color: white;
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+.pagamento {
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+.btn-custom {
+  margin-top: 15px;
+  background: linear-gradient(45deg, #28a745, #34d058);
+  color: white;
+  padding: 12px 25px;
+  border-radius: 30px;
+  border: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn-custom:hover {
+  transform: scale(1.1);
+}
+
+.lanche-img {
+  max-height: 300px;
+  object-fit: cover;
+  filter: brightness(0.9) saturate(1.2);
+}
+
+footer {
+  margin-top: 50px;
+  padding: 20px;
+  background-color: #212529;
+  color: white;
+  text-align: center;
+}
+
+.chamada {
+    font-weight: bold;
+    font-size: 20px;
+    color: #28a745;
+}
+
+/* RESPONSIVO (CELULAR) */
+@media (max-width: 768px) {
+  .titulo {
+    font-size: 24px;
+    text-align: center;
+  }
+
+  .descricao, .ingredientes, .pagamento {
+    text-align: center;
+  }
+
+  .preco {
+    display: block;
+    text-align: center;
+  }
+
+  .btn-custom {
+    width: 100%;
+  }
+}
